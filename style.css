@@ -1,0 +1,289 @@
+*{
+    margin: 0px;
+    font-family: "Lexend Peta", sans-serif;
+    box-sizing: border-box;
+}
+
+
+
+
+/* Navbar */
+
+#container{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 100px;
+}
+
+.logo{
+    width: 50px;
+    margin-top: 20px;
+}
+
+.list-links{
+    list-style: none;
+    display: inline;
+    margin: 0px 20px;
+}
+
+.links{
+    text-decoration: none;
+    color: black;
+    font-weight: 700;
+}
+
+.links:hover{
+    text-decoration: underline;
+    color: red;
+}
+
+
+
+
+/* Home Section */
+
+.homecontents{
+    margin: 17% 0px 0px 8%;
+}
+
+#username{
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+#lname{
+    color: orange;
+}
+
+#info{
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.5;
+    text-align: justify ;
+}
+
+#cv{
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+    background-color: black;
+    color: white;
+    border-radius: 6px;
+    display: inline-block;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+.homeimages{
+    width: 45%;
+    height: 75%;
+    position: absolute;
+    right: 30px;
+    bottom: 0px;
+}
+
+.grp1{
+    position: absolute;
+    height: 100%;
+    bottom: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: bottom 1s, left 1s;
+}
+
+.homeimages:hover #shape {
+    bottom: 100px;
+}
+
+.homeimages:hover #girl{
+    left: 40%;
+}
+
+
+
+/* About Section */
+
+#about{
+    margin: 20% 8% 0px 8%;
+}
+
+.sectionhead{
+    text-align: center;
+}
+
+.mainhead{
+    font-size: 40px;
+}
+
+.subhead{
+    font-size: 20px;
+    color: green;
+}
+
+.aboutbody{
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+    align-items: center;
+}
+
+.aboutimg>img{
+    width: 70%;
+}
+
+.aboutcontent{
+    font-size: 20px;
+    text-align: justify;
+}
+
+.information{
+    margin-top: 1.5rem;
+}
+
+.infobox{
+    margin-top: .7rem;
+}
+
+.infobox>span{
+    margin-left: .2rem;
+}
+
+/* Skill Section */
+
+#skill{
+    margin: 4% 8% 0px 8%;
+}
+
+.skillcontent{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 80px;
+    margin-top: 10px;
+    align-items: center;
+}
+
+#skillimage{
+    width: 70%;
+    margin-left: 90px;
+}
+
+.bars{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0px;
+    position: relative;
+}
+
+.barhead,.barpercent{
+    font-weight: 600;
+    font-size: 1.4rem;
+}
+
+.basebar{
+    background-color: black;
+    height: 10px;
+    width: 100%;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 0px;
+}
+
+.htmlbar{
+    background-color: orange;
+    width: 92%;
+}
+.cssbar{
+    background-color: orange;
+    width: 82%;
+}
+.jsbar{
+    background-color: orange;
+    width: 70%;
+}
+.reactbar{
+    background-color: orange;
+    width: 94%;
+}
+
+
+/* Contact section */
+
+#contact{
+    margin: 0% 8%;
+}
+
+.iconcollections{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5%;
+}
+
+.icon{
+    /* border: solid; */
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px 2.2%;
+}
+
+.icon:hover{
+    background-image: linear-gradient(to top left,rgb(255, 72, 0),rgb(246, 220, 134),yellow);
+}
+
+
+.brands{
+    color: black;
+    font-size: 40px;
+}
+
+.icon:hover .brands{
+    color: white;
+    animation: rotate 4s;
+}
+
+
+@keyframes rotate{
+    0%{
+        transform: rotate(30deg);
+    }
+    25%{
+        transform: rotate(-30deg);
+    }
+    50%{
+        transform: rotate(30deg);
+        color: red;
+    }
+    75%{
+        transform: rotate(-30deg);
+    }
+    100%{
+        transform: rotate(0deg);
+    }
+}
+
+footer{
+    margin: 5%;
+}
+
+#copyright{
+    font-weight: 600;
+    text-align: center;
+}
+
+.upArrow{
+    float: right;
+    margin: -40px 30px 30px 0px;
+}
